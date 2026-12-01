@@ -8,7 +8,7 @@ const PAGE_LINKS={
  home:"index.html",contact:"contact.html",search:"search.html",
  whatsapp:"https://wa.me/94XXXXXXXXX",telegram:"https://t.me/YOUR_CHANNEL",
  physicalScience:"grade-12-physical-science.html",
- bioScience:"grade-12-bio-science.html",
+ bioScience:"https://bio-science.smartclassroom-lk-com.workers.dev",
  commerce:"grade-12-commerce.html",
  engineeringTechnology:"grade-12-engineering-technology.html",
  bioSystemsTechnology:"grade-12-bio-systems-technology.html",
